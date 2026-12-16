@@ -143,7 +143,7 @@
     width: 103px;
     height: 25px;
 
-    background-image: url("/assets/icon/icon.png");
+    background-image: url("../../icon/icon.png");
     background-repeat: no-repeat;
 
     font-size: 0;
@@ -260,7 +260,7 @@
     vertical-align: -4px;
     margin-right: 8px;
 
-    background-image: url("/assets/icon/icon.png");
+    background-image: url("../../icon/icon.png");
     background-repeat: no-repeat;
 
     font-size: 0;
